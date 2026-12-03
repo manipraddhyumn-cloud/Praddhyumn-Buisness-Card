@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d2e">
+<title>Praddhyum Mani | Digital Business Card</title>
+<style>
+:root{color-scheme:dark;--bg:#101d2e;--panel:#17283d;--line:#2b4059;--text:#f5f3ee;--muted:#aebccc;--gold:#c7a36a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 18px;display:grid;place-items:center;background:radial-gradient(ellipse at top,#233c58 0,#101d2e 55%);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text)}
+main{width:min(100%,440px);padding:34px 24px 26px;background:rgba(23,40,61,.96);border:1px solid var(--line);border-radius:28px;box-shadow:0 24px 70px #0006}
+.monogram{width:76px;height:76px;margin:0 auto 20px;border-radius:24px;display:grid;place-items:center;border:1px solid var(--gold);background:#101d2e;color:var(--gold);font-weight:800;font-size:27px;letter-spacing:1px}
+header{text-align:center}
+h1{font-size:28px;letter-spacing:-.7px;margin:0 0 7px}
+.role{margin:0;color:var(--muted);font-size:15px}
+.company{margin:9px 0 0;color:var(--gold);font-size:13px;font-weight:750;letter-spacing:2px}
+.location{margin:9px 0 0;color:var(--muted);font-size:13px}
+.actions{display:grid;gap:12px;margin-top:32px}
+a.action{min-height:62px;display:flex;align-items:center;gap:14px;padding:15px 17px;text-decoration:none;color:var(--text);background:#20344c;border:1px solid #344c67;border-radius:16px;transition:transform .15s,border-color .15s}
+a.action:hover{transform:translateY(-2px);border-color:var(--gold)}
+.icon{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:#101d2e;color:var(--gold);font-weight:800;font-size:17px;flex:none}
+.action strong{font-size:15px;font-weight:650}
+.arrow{margin-left:auto;color:var(--muted);font-size:20px}
+footer{margin-top:25px;padding-top:18px;border-top:1px solid var(--line);text-align:center;color:#8294a8;font-size:11px;letter-spacing:1.5px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="monogram" aria-label="PM monogram">PM</div>
+    <h1>Praddhyum Mani</h1>
+    <p class="role">Senior Designer</p>
+    <p class="company">ZYETA</p>
+    <p class="location">Bengaluru, India</p>
+  </header>
+  <nav class="actions" aria-label="Contact options">
+    <a class="action" href="praddhyum-mani.vcf" download>
+      <span class="icon" aria-hidden="true">＋</span>
+      <strong>Save Contact</strong>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+    <a class="action" href="https://www.linkedin.com/in/praddhyumn-mani/" target="_blank" rel="noopener noreferrer">
+      <span class="icon" aria-hidden="true">in</span>
+      <strong>Connect on LinkedIn</strong>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+    <a class="action" href="https://www.zyeta.com/complete-office-design-services/" target="_blank" rel="noopener noreferrer">
+      <span class="icon" aria-hidden="true">↗</span>
+      <strong>Visit Zyeta</strong>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+  </nav>
+  <footer>DIGITAL BUSINESS CARD</footer>
+</main>
+</body>
+</html>
